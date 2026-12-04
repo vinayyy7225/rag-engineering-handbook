@@ -1,0 +1,30 @@
+title: Knogents RAG Engineering Handbook
+
+description: >-
+  Practical engineering guides for RAG applications,
+  AI chatbots, vector search, TypeScript, PostgreSQL,
+  pgvector, hybrid retrieval and AI optimization.
+
+url: "https://vinayyy7225.github.io"
+baseurl: "/rag-engineering-handbook"
+
+lang: en-US
+
+author:
+  name: Knogents
+  url: "https://knogents.com"
+
+theme: jekyll-theme-primer
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+twitter:
+  card: summary
+
+social:
+  name: Knogents
+  links:
+    - https://knogents.com
+    - https://github.com/vinayyy7225/rag-engineering-handbook
